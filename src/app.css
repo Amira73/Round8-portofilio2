@@ -1,0 +1,47 @@
+.border-bottom-primary { border-bottom: 3px solid #0d6efd !important; } 
+.border-bottom-danger  { border-bottom: 3px solid #dc3545 !important; } 
+.border-bottom-success { border-bottom: 3px solid #198754 !important; }  
+.border-bottom-warning { border-bottom: 3px solid #ffc107 !important; }  
+.border-bottom-info    { border-bottom: 3px solid #0dcaf0 !important; }  
+.border-bottom-purple  { border-bottom: 3px solid #8e44ad !important; }  
+
+/* Timeline base */
+.timeline {
+  position: relative;
+  padding-left: 2rem;
+  margin-left: 1rem;
+  border-left: 3px solid #e9ecef;
+}
+
+/* Item spacing */
+.timeline-item {
+  position: relative;
+  margin-bottom: 3rem;
+}
+
+/* Circular icons */
+.timeline-icon {
+  position: absolute;
+  left: -1.1rem;
+  top: 0;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 0 4px #fff;
+}
+
+/* Light background */
+.timeline-content {
+  background-color: #f8f9fa;
+}
+.work-item{
+
+}
+.work-item:hover{
+      transform: translateY(-10px);
+  box-shadow: 0 15px 25px rgba(0,0,0,.15);
+}
